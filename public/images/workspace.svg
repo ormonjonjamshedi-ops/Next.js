@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="deskBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061d17" />
+      <stop offset="100%" stop-color="#113d31" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" rx="20" fill="url(#deskBg)" />
+
+  <!-- Desk surface -->
+  <rect x="0" y="278" width="640" height="82" fill="#04140f" />
+  <line x1="0" y1="278" x2="640" y2="278" stroke="#b6a45d" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Laptop -->
+  <rect x="165" y="84" width="310" height="186" rx="14" fill="#0f172a" stroke="#b6a45d" stroke-opacity="0.55" stroke-width="2" />
+  <rect x="179" y="98" width="282" height="158" rx="8" fill="#071a15" />
+
+  <!-- Code lines -->
+  <rect x="196" y="116" width="64" height="8" rx="4" fill="#b6a45d" />
+  <rect x="268" y="116" width="84" height="8" rx="4" fill="#6ee7b7" />
+  <rect x="212" y="136" width="110" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.85" />
+  <rect x="212" y="154" width="144" height="8" rx="4" fill="#a7f3d0" fill-opacity="0.7" />
+  <rect x="228" y="172" width="96" height="8" rx="4" fill="#e6d58f" />
+  <rect x="228" y="190" width="160" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.6" />
+  <rect x="212" y="208" width="76" height="8" rx="4" fill="#6ee7b7" />
+  <rect x="196" y="226" width="48" height="8" rx="4" fill="#b6a45d" />
+
+  <!-- Laptop base -->
+  <path d="M135 270H505L520 282H120L135 270Z" fill="#cbd5e1" />
+  <rect x="285" y="272" width="70" height="4" rx="2" fill="#64748b" />
+
+  <!-- Coffee cup -->
+  <rect x="520" y="228" width="42" height="48" rx="8" fill="#f5f5f0" />
+  <path d="M562 240H570C575 240 578 244 578 249V255C578 260 575 264 570 264H562" stroke="#f5f5f0" stroke-width="4" />
+  <path d="M534 214C534 206 540 206 540 198" stroke="#b6a45d" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+  <path d="M548 216C548 208 554 208 554 200" stroke="#b6a45d" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Plant -->
+  <rect x="74" y="226" width="46" height="50" rx="8" fill="#b6a45d" />
+  <ellipse cx="97" cy="202" rx="14" ry="26" fill="#34d399" fill-opacity="0.85" />
+  <ellipse cx="78" cy="212" rx="12" ry="20" transform="rotate(-28 78 212)" fill="#10b981" />
+  <ellipse cx="116" cy="212" rx="12" ry="20" transform="rotate(28 116 212)" fill="#10b981" />
+</svg>

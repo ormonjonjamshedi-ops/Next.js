@@ -13,6 +13,9 @@
 # testing
 /coverage
 
+# local Todo database
+/.todo-data/
+
 # next.js
 /.next/
 /out/

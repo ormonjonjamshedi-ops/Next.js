@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16" fill="none">
+  <rect width="24" height="16" rx="2" fill="#FFFFFF" />
+  <rect width="24" height="4.5" rx="1" fill="#CC0000" />
+  <rect y="11.5" width="24" height="4.5" rx="1" fill="#006600" />
+  <!-- Gold crown + stars -->
+  <path d="M9.5 9.6C10.2 8.7 13.8 8.7 14.5 9.6H9.5Z" fill="#F8C300" />
+  <path d="M10.2 8.5L11 7.2L12 8.1L13 7.2L13.8 8.5H10.2Z" fill="#F8C300" />
+  <circle cx="12" cy="5.7" r="0.45" fill="#F8C300" />
+  <circle cx="10.4" cy="6.1" r="0.4" fill="#F8C300" />
+  <circle cx="13.6" cy="6.1" r="0.4" fill="#F8C300" />
+  <circle cx="9.1" cy="6.9" r="0.38" fill="#F8C300" />
+  <circle cx="14.9" cy="6.9" r="0.38" fill="#F8C300" />
+</svg>

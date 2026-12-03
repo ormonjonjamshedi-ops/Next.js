@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0b2c23" />
+  <!-- Window -->
+  <rect x="40" y="32" width="560" height="336" rx="16" fill="#f5f5f0" />
+  <rect x="40" y="32" width="560" height="46" rx="16" fill="#061d17" />
+  <rect x="40" y="60" width="560" height="18" fill="#061d17" />
+
+  <!-- Nav items + Lang switcher -->
+  <circle cx="72" cy="55" r="10" fill="#b6a45d" />
+  <rect x="92" y="50" width="64" height="10" rx="5" fill="#f5f5f0" />
+  <rect x="260" y="50" width="38" height="9" rx="4.5" fill="#b6a45d" />
+  <rect x="312" y="50" width="38" height="9" rx="4.5" fill="#d6d6ce" fill-opacity="0.6" />
+  <rect x="364" y="50" width="44" height="9" rx="4.5" fill="#d6d6ce" fill-opacity="0.6" />
+
+  <!-- TJ EN RU badge -->
+  <rect x="480" y="43" width="96" height="24" rx="8" fill="#133a2f" />
+  <rect x="484" y="46" width="28" height="18" rx="6" fill="#b6a45d" />
+  <text x="498" y="59" text-anchor="middle" fill="#061d17" font-family="system-ui, sans-serif" font-size="10" font-weight="700">TJ</text>
+  <text x="528" y="59" text-anchor="middle" fill="#d6d6ce" font-family="system-ui, sans-serif" font-size="10" font-weight="600">EN</text>
+  <text x="556" y="59" text-anchor="middle" fill="#d6d6ce" font-family="system-ui, sans-serif" font-size="10" font-weight="600">RU</text>
+
+  <!-- Hero card -->
+  <rect x="64" y="98" width="512" height="148" rx="14" fill="#061d17" />
+  <rect x="88" y="122" width="110" height="18" rx="9" fill="#b6a45d" fill-opacity="0.25" />
+  <rect x="88" y="154" width="210" height="18" rx="6" fill="#ffffff" />
+  <rect x="88" y="182" width="260" height="10" rx="5" fill="#d6d6ce" fill-opacity="0.7" />
+  <rect x="88" y="206" width="88" height="24" rx="8" fill="#b6a45d" />
+  <rect x="454" y="118" width="96" height="108" rx="12" fill="#113d31" stroke="#b6a45d" stroke-opacity="0.6" stroke-dasharray="4 4" />
+  <circle cx="502" cy="172" r="24" fill="#b6a45d" fill-opacity="0.3" />
+
+  <!-- Bottom 3 pills -->
+  <rect x="64" y="266" width="158" height="78" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="82" y="286" width="44" height="16" rx="6" fill="#061d17" />
+  <rect x="82" y="312" width="110" height="10" rx="5" fill="#cbd5e1" />
+
+  <rect x="241" y="266" width="158" height="78" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="259" y="286" width="44" height="16" rx="6" fill="#b6a45d" />
+  <rect x="259" y="312" width="110" height="10" rx="5" fill="#cbd5e1" />
+
+  <rect x="418" y="266" width="158" height="78" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="436" y="286" width="44" height="16" rx="6" fill="#061d17" />
+  <rect x="436" y="312" width="110" height="10" rx="5" fill="#cbd5e1" />
+</svg>

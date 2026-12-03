@@ -12,6 +12,7 @@
 
 # testing
 /coverage
+/.todo-data/
 
 # next.js
 /.next/

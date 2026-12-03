@@ -1,1 +1,81 @@
 @import "tailwindcss";
+
+:root {
+  --background: #fff;
+  --foreground: #202036;
+  --muted: #f3f2f8;
+  --muted-foreground: #55566d;
+  --accent: #efedf9;
+  --accent-foreground: #352378;
+  --primary: #533ac9;
+  --primary-foreground: #fff;
+  --destructive: #ac2738;
+  --border: #e1e2ed;
+  --input: #c7c8da;
+  --ring: #5b3dd0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  body { background: #f6f7fb; color: var(--foreground); font-family: system-ui, sans-serif; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+.container {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.page-heading,
+.toolbar,
+.pagination nav,
+.inline-field,
+.search,
+.row-actions,
+.dialog-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.page-heading, .toolbar { justify-content: space-between; }
+.page-heading { padding: 36px 0 22px; }
+.page-heading h1 { font-size: 2.25rem; font-weight: 650; letter-spacing: -0.025em; }
+
+.directory {
+  overflow: hidden;
+  margin-bottom: 32px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--background);
+}
+
+.toolbar { padding: 14px; }
+.search { flex: 1; min-width: 210px; flex-wrap: nowrap; }
+.search input { max-width: 280px; }
+.row-actions { gap: 5px; }
+.pagination { border-top: 1px solid var(--border); color: var(--muted-foreground); }
+.message { padding: 16px; }
+.message p { margin-bottom: 8px; }
+.error { color: var(--destructive); }
+
+[data-slot="dialog-content"] fieldset { display: grid; gap: 8px; min-width: 0; }
+.checkbox { display: flex; align-items: center; gap: 6px; margin: 4px 0; }
+.dialog-actions { justify-content: flex-end; margin-top: 14px; }
